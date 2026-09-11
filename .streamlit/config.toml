@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#52DFC6"
+backgroundColor = "#071012"
+secondaryBackgroundColor = "#0B181B"
+textColor = "#EEF5F7"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Allows a compressed full-shift recording when manual upload is unavoidable.
+# Hardware ingestion should still write directly to the inbox instead of using a browser.
+maxUploadSize = 2048

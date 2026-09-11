@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "id": "recorder-01",
+      "name": "员工 1 录音设备",
+      "employee_id": "employee-001",
+      "adapter": "vendor_protocol_placeholder",
+      "enabled": false,
+      "connection": {}
+    },
+    {
+      "id": "recorder-02",
+      "name": "员工 2 录音设备",
+      "employee_id": "employee-002",
+      "adapter": "vendor_protocol_placeholder",
+      "enabled": false,
+      "connection": {}
+    }
+  ]
+}
